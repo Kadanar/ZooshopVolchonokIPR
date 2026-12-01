@@ -1,0 +1,1482 @@
+{
+ "top": [
+  {
+   "slug": "dog-food",
+   "name": "Корм для собак",
+   "description": "Сухой и влажный корм, лакомства для собак всех пород",
+   "order": 1
+  },
+  {
+   "slug": "cat-food",
+   "name": "Корм для кошек",
+   "description": "Сухой и влажный корм, лакомства, кошачья мята и трава",
+   "order": 2
+  },
+  {
+   "slug": "toys",
+   "name": "Игрушки",
+   "description": "Мячи, канаты, дразнилки и интерактивные игрушки",
+   "order": 3
+  },
+  {
+   "slug": "accessories",
+   "name": "Аксессуары",
+   "description": "Ошейники, поводки, миски, лежанки, переноски, одежда, когтеточки",
+   "order": 4
+  },
+  {
+   "slug": "health",
+   "name": "Здоровье и уход",
+   "description": "Витамины, защита от паразитов, груминг и гигиена",
+   "order": 5
+  },
+  {
+   "slug": "litter",
+   "name": "Наполнители и туалеты",
+   "description": "Наполнители, лотки, пелёнки и пакеты для уборки",
+   "order": 6
+  },
+  {
+   "slug": "small-pets",
+   "name": "Грызуны, птицы, рыбки",
+   "description": "Корма, клетки и аквариумы для мелких питомцев",
+   "order": 7
+  }
+ ],
+ "sub": [
+  {
+   "slug": "dog-dry",
+   "name": "Сухой корм для собак",
+   "parent": "dog-food"
+  },
+  {
+   "slug": "dog-wet",
+   "name": "Влажный корм для собак",
+   "parent": "dog-food"
+  },
+  {
+   "slug": "dog-treats",
+   "name": "Лакомства для собак",
+   "parent": "dog-food"
+  },
+  {
+   "slug": "cat-dry",
+   "name": "Сухой корм для кошек",
+   "parent": "cat-food"
+  },
+  {
+   "slug": "cat-wet",
+   "name": "Влажный корм для кошек",
+   "parent": "cat-food"
+  },
+  {
+   "slug": "cat-treats",
+   "name": "Лакомства для кошек",
+   "parent": "cat-food"
+  },
+  {
+   "slug": "cat-grass",
+   "name": "Кошачья мята и трава",
+   "parent": "cat-food"
+  },
+  {
+   "slug": "balls",
+   "name": "Мячи",
+   "parent": "toys"
+  },
+  {
+   "slug": "ropes",
+   "name": "Канаты и грызунки",
+   "parent": "toys"
+  },
+  {
+   "slug": "teasers",
+   "name": "Дразнилки",
+   "parent": "toys"
+  },
+  {
+   "slug": "puzzles",
+   "name": "Интерактивные игрушки",
+   "parent": "toys"
+  },
+  {
+   "slug": "plush",
+   "name": "Мягкие игрушки",
+   "parent": "toys"
+  },
+  {
+   "slug": "collars",
+   "name": "Ошейники и шлейки",
+   "parent": "accessories"
+  },
+  {
+   "slug": "leashes",
+   "name": "Поводки и рулетки",
+   "parent": "accessories"
+  },
+  {
+   "slug": "bowls",
+   "name": "Миски и поилки",
+   "parent": "accessories"
+  },
+  {
+   "slug": "beds",
+   "name": "Лежанки и домики",
+   "parent": "accessories"
+  },
+  {
+   "slug": "carriers",
+   "name": "Переноски",
+   "parent": "accessories"
+  },
+  {
+   "slug": "clothes",
+   "name": "Одежда и обувь",
+   "parent": "accessories"
+  },
+  {
+   "slug": "scratchers",
+   "name": "Когтеточки и комплексы",
+   "parent": "accessories"
+  },
+  {
+   "slug": "vitamins",
+   "name": "Витамины и добавки",
+   "parent": "health"
+  },
+  {
+   "slug": "parasites",
+   "name": "От блох и клещей",
+   "parent": "health"
+  },
+  {
+   "slug": "grooming",
+   "name": "Груминг и гигиена",
+   "parent": "health"
+  },
+  {
+   "slug": "fillers",
+   "name": "Наполнители",
+   "parent": "litter"
+  },
+  {
+   "slug": "trays",
+   "name": "Лотки и совки",
+   "parent": "litter"
+  },
+  {
+   "slug": "diapers",
+   "name": "Пелёнки и пакеты",
+   "parent": "litter"
+  },
+  {
+   "slug": "rodent-food",
+   "name": "Корм для грызунов",
+   "parent": "small-pets"
+  },
+  {
+   "slug": "bird-food",
+   "name": "Корм для птиц",
+   "parent": "small-pets"
+  },
+  {
+   "slug": "fish-food",
+   "name": "Корм для рыб",
+   "parent": "small-pets"
+  },
+  {
+   "slug": "cages",
+   "name": "Клетки и аквариумы",
+   "parent": "small-pets"
+  }
+ ],
+ "products": [
+  {
+   "article": "DOG-001",
+   "name": "Royal Canin для собак средних пород",
+   "description": "Сухой корм для взрослых собак средних пород весом 11–25 кг, 3 кг",
+   "price": 45.9,
+   "stock": 50,
+   "category": "dog-dry",
+   "image": "/img/products/dog-001.svg"
+  },
+  {
+   "article": "DOG-002",
+   "name": "Pedigree для щенков",
+   "description": "Сухой корм для щенков всех пород с курицей и рисом, 2,2 кг",
+   "price": 32.0,
+   "stock": 40,
+   "category": "dog-dry",
+   "image": "/img/products/dog-002.svg"
+  },
+  {
+   "article": "DOG-004",
+   "name": "Purina Pro Plan для крупных пород",
+   "description": "Сухой корм для взрослых собак крупных пород с курицей, 3 кг",
+   "price": 58.5,
+   "stock": 30,
+   "category": "dog-dry",
+   "image": "/img/products/dog-004.svg"
+  },
+  {
+   "article": "DOG-005",
+   "name": "Brit Care беззерновой с лососем",
+   "description": "Гипоаллергенный беззерновой корм с лососем и картофелем, 3 кг",
+   "price": 64.0,
+   "stock": 22,
+   "category": "dog-dry",
+   "image": "/img/products/dog-005.svg"
+  },
+  {
+   "article": "DOG-006",
+   "name": "Acana Adult Small Breed",
+   "description": "Корм для собак мелких пород с курицей и индейкой, 2 кг",
+   "price": 72.9,
+   "stock": 18,
+   "category": "dog-dry",
+   "image": "/img/products/dog-006.svg"
+  },
+  {
+   "article": "DOG-007",
+   "name": "Hill’s Senior 7+",
+   "description": "Сухой корм для пожилых собак старше 7 лет, 2,5 кг",
+   "price": 69.0,
+   "stock": 15,
+   "category": "dog-dry",
+   "image": "/img/products/dog-007.svg"
+  },
+  {
+   "article": "DOG-008",
+   "name": "Волчонок Эконом с говядиной",
+   "description": "Полнорационный корм собственной марки, 10 кг",
+   "price": 39.9,
+   "stock": 60,
+   "category": "dog-dry",
+   "image": "/img/products/dog-008.svg"
+  },
+  {
+   "article": "DOG-003",
+   "name": "Chappi говядина и овощи",
+   "description": "Влажный корм для взрослых собак с говядиной, банка 400 г",
+   "price": 4.5,
+   "stock": 60,
+   "category": "dog-wet",
+   "image": "/img/products/dog-003.svg"
+  },
+  {
+   "article": "DOG-009",
+   "name": "Cesar паштет с ягнёнком",
+   "description": "Паштет для мелких пород, ламистер 100 г",
+   "price": 2.9,
+   "stock": 120,
+   "category": "dog-wet",
+   "image": "/img/products/dog-009.svg"
+  },
+  {
+   "article": "DOG-010",
+   "name": "Pedigree кусочки в соусе с курицей",
+   "description": "Пауч для взрослых собак, 85 г",
+   "price": 1.9,
+   "stock": 150,
+   "category": "dog-wet",
+   "image": "/img/products/dog-010.svg"
+  },
+  {
+   "article": "DOG-011",
+   "name": "Мясные консервы «Волчонок» с индейкой",
+   "description": "Консервы с индейкой и рисом, 750 г",
+   "price": 6.8,
+   "stock": 70,
+   "category": "dog-wet",
+   "image": "/img/products/dog-011.svg"
+  },
+  {
+   "article": "DOG-012",
+   "name": "Rinti Gold с кроликом",
+   "description": "Влажный корм для собак мелких пород, 185 г",
+   "price": 5.2,
+   "stock": 45,
+   "category": "dog-wet",
+   "image": "/img/products/dog-012.svg"
+  },
+  {
+   "article": "TRT-001",
+   "name": "Жевательные косточки из жил",
+   "description": "Натуральные косточки для чистки зубов, 5 шт.",
+   "price": 7.9,
+   "stock": 80,
+   "category": "dog-treats",
+   "image": "/img/products/trt-001.svg"
+  },
+  {
+   "article": "TRT-002",
+   "name": "Сушёные куриные грудки",
+   "description": "Лакомство из 100% курицы, 100 г",
+   "price": 8.5,
+   "stock": 65,
+   "category": "dog-treats",
+   "image": "/img/products/trt-002.svg"
+  },
+  {
+   "article": "TRT-003",
+   "name": "Печенье для дрессировки",
+   "description": "Маленькие косточки-печенье для поощрения, 200 г",
+   "price": 4.9,
+   "stock": 90,
+   "category": "dog-treats",
+   "image": "/img/products/trt-003.svg"
+  },
+  {
+   "article": "TRT-004",
+   "name": "Говяжьи уши",
+   "description": "Сушёные говяжьи уши, 3 шт.",
+   "price": 9.9,
+   "stock": 40,
+   "category": "dog-treats",
+   "image": "/img/products/trt-004.svg"
+  },
+  {
+   "article": "TRT-005",
+   "name": "Dentastix для мелких пород",
+   "description": "Палочки для ухода за зубами, 7 шт.",
+   "price": 6.4,
+   "stock": 75,
+   "category": "dog-treats",
+   "image": "/img/products/trt-005.svg"
+  },
+  {
+   "article": "CAT-001",
+   "name": "Whiskas для кошек",
+   "description": "Сухой корм для взрослых кошек с курицей, 1,9 кг",
+   "price": 12.5,
+   "stock": 80,
+   "category": "cat-dry",
+   "image": "/img/products/cat-001.svg"
+  },
+  {
+   "article": "CAT-003",
+   "name": "Purina One для стерилизованных",
+   "description": "Сухой корм для стерилизованных кошек с лососем, 1,5 кг",
+   "price": 22.0,
+   "stock": 45,
+   "category": "cat-dry",
+   "image": "/img/products/cat-003.svg"
+  },
+  {
+   "article": "CAT-004",
+   "name": "Royal Canin Kitten",
+   "description": "Корм для котят до 12 месяцев, 2 кг",
+   "price": 38.9,
+   "stock": 30,
+   "category": "cat-dry",
+   "image": "/img/products/cat-004.svg"
+  },
+  {
+   "article": "CAT-005",
+   "name": "Royal Canin Hair & Skin",
+   "description": "Корм для здоровья кожи и шерсти, 2 кг",
+   "price": 41.5,
+   "stock": 25,
+   "category": "cat-dry",
+   "image": "/img/products/cat-005.svg"
+  },
+  {
+   "article": "CAT-006",
+   "name": "Brit Premium с индейкой",
+   "description": "Сухой корм для взрослых кошек, 1,5 кг",
+   "price": 19.9,
+   "stock": 35,
+   "category": "cat-dry",
+   "image": "/img/products/cat-006.svg"
+  },
+  {
+   "article": "CAT-007",
+   "name": "Монж для домашних кошек",
+   "description": "Итальянский корм для кошек, живущих дома, 1,5 кг",
+   "price": 29.5,
+   "stock": 20,
+   "category": "cat-dry",
+   "image": "/img/products/cat-007.svg"
+  },
+  {
+   "article": "CAT-002",
+   "name": "Felix паучи для кошек",
+   "description": "Влажный корм в желе с лососем и форелью, 85 г",
+   "price": 1.8,
+   "stock": 100,
+   "category": "cat-wet",
+   "image": "/img/products/cat-002.svg"
+  },
+  {
+   "article": "CAT-008",
+   "name": "Sheba ломтики с тунцом",
+   "description": "Деликатес в соусе для взрослых кошек, 85 г",
+   "price": 2.4,
+   "stock": 110,
+   "category": "cat-wet",
+   "image": "/img/products/cat-008.svg"
+  },
+  {
+   "article": "CAT-009",
+   "name": "Gourmet мусс с говядиной",
+   "description": "Нежный мусс, баночка 85 г",
+   "price": 2.7,
+   "stock": 90,
+   "category": "cat-wet",
+   "image": "/img/products/cat-009.svg"
+  },
+  {
+   "article": "CAT-010",
+   "name": "Whiskas рагу с курицей",
+   "description": "Рагу для взрослых кошек, пауч 75 г",
+   "price": 1.6,
+   "stock": 140,
+   "category": "cat-wet",
+   "image": "/img/products/cat-010.svg"
+  },
+  {
+   "article": "CAT-011",
+   "name": "Консервы для котят «Волчонок»",
+   "description": "Паштет с телятиной для котят, 100 г",
+   "price": 2.2,
+   "stock": 60,
+   "category": "cat-wet",
+   "image": "/img/products/cat-011.svg"
+  },
+  {
+   "article": "CTR-001",
+   "name": "Жидкое лакомство-пюре с курицей",
+   "description": "Кремовое лакомство в стиках, 4 × 15 г",
+   "price": 4.9,
+   "stock": 85,
+   "category": "cat-treats",
+   "image": "/img/products/ctr-001.svg"
+  },
+  {
+   "article": "CTR-002",
+   "name": "Подушечки с начинкой из сыра",
+   "description": "Хрустящие подушечки с мягкой начинкой, 60 г",
+   "price": 3.5,
+   "stock": 95,
+   "category": "cat-treats",
+   "image": "/img/products/ctr-002.svg"
+  },
+  {
+   "article": "CTR-003",
+   "name": "Лакомство для вывода шерсти",
+   "description": "Подушечки с солодом против комков шерсти, 60 г",
+   "price": 3.9,
+   "stock": 70,
+   "category": "cat-treats",
+   "image": "/img/products/ctr-003.svg"
+  },
+  {
+   "article": "CTR-004",
+   "name": "Сушёная рыбка",
+   "description": "Сушёная рыбка корюшка, 50 г",
+   "price": 5.5,
+   "stock": 50,
+   "category": "cat-treats",
+   "image": "/img/products/ctr-004.svg"
+  },
+  {
+   "article": "GRS-001",
+   "name": "Кошачья мята сушёная",
+   "description": "Натуральная кошачья мята для игр и релаксации, 15 г",
+   "price": 3.2,
+   "stock": 100,
+   "category": "cat-grass",
+   "image": "/img/products/grs-001.svg"
+  },
+  {
+   "article": "GRS-002",
+   "name": "Трава для кошек (овёс), лоток",
+   "description": "Готовая к проращиванию трава в лотке",
+   "price": 4.5,
+   "stock": 60,
+   "category": "cat-grass",
+   "image": "/img/products/grs-002.svg"
+  },
+  {
+   "article": "GRS-003",
+   "name": "Спрей с кошачьей мятой",
+   "description": "Спрей для привлечения к когтеточке и лежанке, 50 мл",
+   "price": 6.9,
+   "stock": 40,
+   "category": "cat-grass",
+   "image": "/img/products/grs-003.svg"
+  },
+  {
+   "article": "GRS-004",
+   "name": "Семена кошачьей травы (пшеница)",
+   "description": "Пакет семян для выращивания дома, 100 г",
+   "price": 2.5,
+   "stock": 90,
+   "category": "cat-grass",
+   "image": "/img/products/grs-004.svg"
+  },
+  {
+   "article": "GRS-005",
+   "name": "Мятные шарики",
+   "description": "Прессованные шарики из кошачьей мяты, 3 шт.",
+   "price": 3.8,
+   "stock": 55,
+   "category": "cat-grass",
+   "image": "/img/products/grs-005.svg"
+  },
+  {
+   "article": "TOY-001",
+   "name": "Мячик резиновый для собак",
+   "description": "Прочный резиновый мячик для активных игр, 6 см",
+   "price": 5.5,
+   "stock": 70,
+   "category": "balls",
+   "image": "/img/products/toy-001.svg"
+  },
+  {
+   "article": "BAL-001",
+   "name": "Теннисный мяч для собак, 3 шт.",
+   "description": "Мягкие теннисные мячи, безопасные для зубов",
+   "price": 6.9,
+   "stock": 60,
+   "category": "balls",
+   "image": "/img/products/bal-001.svg"
+  },
+  {
+   "article": "BAL-002",
+   "name": "Мяч футбольный мини",
+   "description": "Виниловый мяч для собак, 10 см",
+   "price": 7.5,
+   "stock": 35,
+   "category": "balls",
+   "image": "/img/products/bal-002.svg"
+  },
+  {
+   "article": "BAL-003",
+   "name": "Мяч светящийся в темноте",
+   "description": "Для вечерних прогулок, 6,5 см",
+   "price": 9.9,
+   "stock": 30,
+   "category": "balls",
+   "image": "/img/products/bal-003.svg"
+  },
+  {
+   "article": "BAL-004",
+   "name": "Мяч с пищалкой",
+   "description": "Латексный мяч со звуком",
+   "price": 4.5,
+   "stock": 80,
+   "category": "balls",
+   "image": "/img/products/bal-004.svg"
+  },
+  {
+   "article": "BAL-005",
+   "name": "Мяч-дозатор для лакомств",
+   "description": "Прячьте внутрь сухой корм — собака будет добывать его сама",
+   "price": 12.9,
+   "stock": 25,
+   "category": "balls",
+   "image": "/img/products/bal-005.svg"
+  },
+  {
+   "article": "BAL-006",
+   "name": "Мяч на верёвке",
+   "description": "Мяч из литой резины на прочной верёвке",
+   "price": 8.4,
+   "stock": 40,
+   "category": "balls",
+   "image": "/img/products/bal-006.svg"
+  },
+  {
+   "article": "BAL-007",
+   "name": "Мячики для кошек с колокольчиком, 4 шт.",
+   "description": "Лёгкие пластиковые мячики с колокольчиком внутри",
+   "price": 3.9,
+   "stock": 90,
+   "category": "balls",
+   "image": "/img/products/bal-007.svg"
+  },
+  {
+   "article": "BAL-008",
+   "name": "Мяч баскетбольный мини",
+   "description": "Резиновый мяч с текстурой, 8 см",
+   "price": 6.5,
+   "stock": 45,
+   "category": "balls",
+   "image": "/img/products/bal-008.svg"
+  },
+  {
+   "article": "BAL-009",
+   "name": "Мяч-ёжик массажный",
+   "description": "Мяч с шипами для массажа дёсен",
+   "price": 5.2,
+   "stock": 55,
+   "category": "balls",
+   "image": "/img/products/bal-009.svg"
+  },
+  {
+   "article": "TOY-003",
+   "name": "Канат для собак",
+   "description": "Верёвочная игрушка для перетягивания, 30 см",
+   "price": 7.5,
+   "stock": 55,
+   "category": "ropes",
+   "image": "/img/products/toy-003.svg"
+  },
+  {
+   "article": "RPE-001",
+   "name": "Канат с двумя узлами",
+   "description": "Хлопковый канат, 45 см",
+   "price": 9.2,
+   "stock": 40,
+   "category": "ropes",
+   "image": "/img/products/rpe-001.svg"
+  },
+  {
+   "article": "RPE-002",
+   "name": "Грызунок-косточка нейлоновая",
+   "description": "Прочная косточка со вкусом бекона",
+   "price": 11.5,
+   "stock": 35,
+   "category": "ropes",
+   "image": "/img/products/rpe-002.svg"
+  },
+  {
+   "article": "RPE-003",
+   "name": "Грызунок для щенков (охлаждающий)",
+   "description": "Помогает при прорезывании зубов",
+   "price": 8.9,
+   "stock": 30,
+   "category": "ropes",
+   "image": "/img/products/rpe-003.svg"
+  },
+  {
+   "article": "RPE-004",
+   "name": "Кольцо-грейфер",
+   "description": "Кольцо из резины для игр вдвоём",
+   "price": 10.5,
+   "stock": 25,
+   "category": "ropes",
+   "image": "/img/products/rpe-004.svg"
+  },
+  {
+   "article": "TOY-002",
+   "name": "Дразнилка с пером для кошек",
+   "description": "Интерактивная дразнилка на палочке с пером",
+   "price": 3.9,
+   "stock": 90,
+   "category": "teasers",
+   "image": "/img/products/toy-002.svg"
+  },
+  {
+   "article": "TSR-001",
+   "name": "Удочка с мышкой",
+   "description": "Дразнилка на упругой леске с плюшевой мышкой",
+   "price": 4.8,
+   "stock": 70,
+   "category": "teasers",
+   "image": "/img/products/tsr-001.svg"
+  },
+  {
+   "article": "TSR-002",
+   "name": "Лазерная указка",
+   "description": "Лазер для игр с кошкой, на батарейках",
+   "price": 6.5,
+   "stock": 45,
+   "category": "teasers",
+   "image": "/img/products/tsr-002.svg"
+  },
+  {
+   "article": "TSR-003",
+   "name": "Дразнилка-бабочка",
+   "description": "Пружинка с бабочкой из ткани",
+   "price": 3.5,
+   "stock": 60,
+   "category": "teasers",
+   "image": "/img/products/tsr-003.svg"
+  },
+  {
+   "article": "TSR-004",
+   "name": "Мышки меховые, 5 шт.",
+   "description": "Набор мышек из натурального меха",
+   "price": 4.2,
+   "stock": 85,
+   "category": "teasers",
+   "image": "/img/products/tsr-004.svg"
+  },
+  {
+   "article": "PZL-001",
+   "name": "Головоломка для собак «Лабиринт»",
+   "description": "Спрячьте лакомства под крышками — развивает сообразительность",
+   "price": 24.9,
+   "stock": 20,
+   "category": "puzzles",
+   "image": "/img/products/pzl-001.svg"
+  },
+  {
+   "article": "PZL-002",
+   "name": "Трек с шариками для кошек",
+   "description": "Трёхъярусная башня с бегающими шариками",
+   "price": 18.5,
+   "stock": 25,
+   "category": "puzzles",
+   "image": "/img/products/pzl-002.svg"
+  },
+  {
+   "article": "PZL-003",
+   "name": "Нюхательный коврик",
+   "description": "Коврик для поиска лакомств, 45 × 45 см",
+   "price": 22.0,
+   "stock": 18,
+   "category": "puzzles",
+   "image": "/img/products/pzl-003.svg"
+  },
+  {
+   "article": "PZL-004",
+   "name": "Интерактивная мышь на батарейках",
+   "description": "Бегающая мышка, реагирует на прикосновение",
+   "price": 15.9,
+   "stock": 22,
+   "category": "puzzles",
+   "image": "/img/products/pzl-004.svg"
+  },
+  {
+   "article": "PLS-001",
+   "name": "Плюшевый волчонок",
+   "description": "Мягкая игрушка с пищалкой — символ нашего магазина",
+   "price": 9.9,
+   "stock": 50,
+   "category": "plush",
+   "image": "/img/products/pls-001.svg"
+  },
+  {
+   "article": "PLS-002",
+   "name": "Утка с пищалкой",
+   "description": "Плюшевая уточка для собак",
+   "price": 7.5,
+   "stock": 45,
+   "category": "plush",
+   "image": "/img/products/pls-002.svg"
+  },
+  {
+   "article": "PLS-003",
+   "name": "Шуршащая рыбка с мятой",
+   "description": "Мягкая рыбка с кошачьей мятой внутри",
+   "price": 5.9,
+   "stock": 55,
+   "category": "plush",
+   "image": "/img/products/pls-003.svg"
+  },
+  {
+   "article": "PLS-004",
+   "name": "Плюшевый ёжик",
+   "description": "Игрушка-ёжик для собак мелких пород",
+   "price": 6.8,
+   "stock": 40,
+   "category": "plush",
+   "image": "/img/products/pls-004.svg"
+  },
+  {
+   "article": "ACC-001",
+   "name": "Ошейник кожаный для собак",
+   "description": "Натуральная кожа, размер M, металлическая пряжка",
+   "price": 15.0,
+   "stock": 30,
+   "category": "collars",
+   "image": "/img/products/acc-001.svg"
+  },
+  {
+   "article": "COL-001",
+   "name": "Ошейник светоотражающий",
+   "description": "Нейлоновый ошейник со светоотражающей лентой, размеры S–L",
+   "price": 9.9,
+   "stock": 50,
+   "category": "collars",
+   "image": "/img/products/col-001.svg"
+  },
+  {
+   "article": "COL-002",
+   "name": "Ошейник для кошек с колокольчиком",
+   "description": "Безопасная застёжка, бархат",
+   "price": 4.5,
+   "stock": 70,
+   "category": "collars",
+   "image": "/img/products/col-002.svg"
+  },
+  {
+   "article": "COL-003",
+   "name": "Шлейка прогулочная мягкая",
+   "description": "Шлейка-жилет с сеткой, размер S",
+   "price": 19.9,
+   "stock": 28,
+   "category": "collars",
+   "image": "/img/products/col-003.svg"
+  },
+  {
+   "article": "COL-004",
+   "name": "Шлейка для кошек с поводком",
+   "description": "Комплект для прогулок с кошкой",
+   "price": 14.5,
+   "stock": 30,
+   "category": "collars",
+   "image": "/img/products/col-004.svg"
+  },
+  {
+   "article": "COL-005",
+   "name": "Адресник-медальон с гравировкой",
+   "description": "Медальон-косточка, гравировка имени и телефона",
+   "price": 8.0,
+   "stock": 60,
+   "category": "collars",
+   "image": "/img/products/col-005.svg"
+  },
+  {
+   "article": "COL-006",
+   "name": "Ошейник от блох и клещей",
+   "description": "Защита до 7 месяцев, для собак",
+   "price": 18.9,
+   "stock": 35,
+   "category": "collars",
+   "image": "/img/products/col-006.svg"
+  },
+  {
+   "article": "ACC-002",
+   "name": "Поводок нейлоновый 5 м",
+   "description": "Прочный нейлоновый поводок длиной 5 метров",
+   "price": 18.5,
+   "stock": 25,
+   "category": "leashes",
+   "image": "/img/products/acc-002.svg"
+  },
+  {
+   "article": "LSH-001",
+   "name": "Рулетка-поводок 5 м для собак до 20 кг",
+   "description": "Лента, кнопка блокировки",
+   "price": 27.9,
+   "stock": 20,
+   "category": "leashes",
+   "image": "/img/products/lsh-001.svg"
+  },
+  {
+   "article": "LSH-002",
+   "name": "Рулетка 8 м для крупных собак",
+   "description": "Трос, до 50 кг",
+   "price": 39.9,
+   "stock": 12,
+   "category": "leashes",
+   "image": "/img/products/lsh-002.svg"
+  },
+  {
+   "article": "LSH-003",
+   "name": "Поводок кожаный плетёный",
+   "description": "Натуральная кожа, 1,2 м",
+   "price": 25.0,
+   "stock": 15,
+   "category": "leashes",
+   "image": "/img/products/lsh-003.svg"
+  },
+  {
+   "article": "LSH-004",
+   "name": "Поводок-перестёжка",
+   "description": "Регулируемая длина 1–2 м",
+   "price": 16.5,
+   "stock": 22,
+   "category": "leashes",
+   "image": "/img/products/lsh-004.svg"
+  },
+  {
+   "article": "LSH-005",
+   "name": "Поводок светодиодный",
+   "description": "Светится в темноте, зарядка от USB",
+   "price": 21.9,
+   "stock": 18,
+   "category": "leashes",
+   "image": "/img/products/lsh-005.svg"
+  },
+  {
+   "article": "BWL-001",
+   "name": "Миска керамическая «Лапки»",
+   "description": "Керамика, 350 мл",
+   "price": 11.9,
+   "stock": 40,
+   "category": "bowls",
+   "image": "/img/products/bwl-001.svg"
+  },
+  {
+   "article": "BWL-002",
+   "name": "Миска металлическая на подставке",
+   "description": "Нержавеющая сталь, 2 × 700 мл",
+   "price": 24.5,
+   "stock": 20,
+   "category": "bowls",
+   "image": "/img/products/bwl-002.svg"
+  },
+  {
+   "article": "BWL-003",
+   "name": "Миска для медленного поедания",
+   "description": "Лабиринт внутри замедляет еду",
+   "price": 13.5,
+   "stock": 30,
+   "category": "bowls",
+   "image": "/img/products/bwl-003.svg"
+  },
+  {
+   "article": "BWL-004",
+   "name": "Фонтан-поилка для кошек",
+   "description": "Проточная вода, фильтр, 2 л",
+   "price": 45.0,
+   "stock": 12,
+   "category": "bowls",
+   "image": "/img/products/bwl-004.svg"
+  },
+  {
+   "article": "BWL-005",
+   "name": "Поилка дорожная складная",
+   "description": "Силиконовая миска на карабине",
+   "price": 6.9,
+   "stock": 50,
+   "category": "bowls",
+   "image": "/img/products/bwl-005.svg"
+  },
+  {
+   "article": "BWL-006",
+   "name": "Автокормушка с таймером",
+   "description": "Кормит питомца по расписанию, 3 л",
+   "price": 79.0,
+   "stock": 8,
+   "category": "bowls",
+   "image": "/img/products/bwl-006.svg"
+  },
+  {
+   "article": "BED-001",
+   "name": "Лежанка круглая «Пончик»",
+   "description": "Мягкая лежанка с высокими бортиками, 60 см",
+   "price": 49.9,
+   "stock": 15,
+   "category": "beds",
+   "image": "/img/products/bed-001.svg"
+  },
+  {
+   "article": "BED-002",
+   "name": "Домик для кошки «Избушка»",
+   "description": "Мягкий домик с подушкой",
+   "price": 42.0,
+   "stock": 12,
+   "category": "beds",
+   "image": "/img/products/bed-002.svg"
+  },
+  {
+   "article": "BED-003",
+   "name": "Матрас ортопедический для собак",
+   "description": "Для крупных и пожилых собак, 100 × 70 см",
+   "price": 89.0,
+   "stock": 8,
+   "category": "beds",
+   "image": "/img/products/bed-003.svg"
+  },
+  {
+   "article": "BED-004",
+   "name": "Гамак на батарею для кошек",
+   "description": "Тёплое место у радиатора",
+   "price": 17.5,
+   "stock": 25,
+   "category": "beds",
+   "image": "/img/products/bed-004.svg"
+  },
+  {
+   "article": "BED-005",
+   "name": "Плед флисовый «Волчонок»",
+   "description": "Мягкий плед 100 × 70 см",
+   "price": 14.9,
+   "stock": 30,
+   "category": "beds",
+   "image": "/img/products/bed-005.svg"
+  },
+  {
+   "article": "CAR-001",
+   "name": "Переноска пластиковая для кошек",
+   "description": "До 8 кг, металлическая дверца",
+   "price": 39.9,
+   "stock": 14,
+   "category": "carriers",
+   "image": "/img/products/car-001.svg"
+  },
+  {
+   "article": "CAR-002",
+   "name": "Сумка-переноска тканевая",
+   "description": "Сетчатые окна, мягкое дно",
+   "price": 45.5,
+   "stock": 10,
+   "category": "carriers",
+   "image": "/img/products/car-002.svg"
+  },
+  {
+   "article": "CAR-003",
+   "name": "Рюкзак-переноска с иллюминатором",
+   "description": "Для кошек и мелких собак",
+   "price": 69.0,
+   "stock": 7,
+   "category": "carriers",
+   "image": "/img/products/car-003.svg"
+  },
+  {
+   "article": "CAR-004",
+   "name": "Автогамак для собак",
+   "description": "Защищает сиденья автомобиля",
+   "price": 55.0,
+   "stock": 9,
+   "category": "carriers",
+   "image": "/img/products/car-004.svg"
+  },
+  {
+   "article": "CLT-001",
+   "name": "Комбинезон зимний утеплённый",
+   "description": "Для мелких пород, размеры XS–L",
+   "price": 35.0,
+   "stock": 20,
+   "category": "clothes",
+   "image": "/img/products/clt-001.svg"
+  },
+  {
+   "article": "CLT-002",
+   "name": "Дождевик со светоотражателем",
+   "description": "Непромокаемый плащ для собак",
+   "price": 22.5,
+   "stock": 25,
+   "category": "clothes",
+   "image": "/img/products/clt-002.svg"
+  },
+  {
+   "article": "CLT-003",
+   "name": "Ботинки для собак, 4 шт.",
+   "description": "Защищают лапы от реагентов",
+   "price": 28.0,
+   "stock": 18,
+   "category": "clothes",
+   "image": "/img/products/clt-003.svg"
+  },
+  {
+   "article": "CLT-004",
+   "name": "Свитер вязаный «Олени»",
+   "description": "Тёплый свитер с новогодним узором",
+   "price": 24.9,
+   "stock": 22,
+   "category": "clothes",
+   "image": "/img/products/clt-004.svg"
+  },
+  {
+   "article": "CLT-005",
+   "name": "Бандана для собак",
+   "description": "Хлопковая бандана, принт «Лапки»",
+   "price": 6.5,
+   "stock": 40,
+   "category": "clothes",
+   "image": "/img/products/clt-005.svg"
+  },
+  {
+   "article": "SCR-001",
+   "name": "Когтеточка-столбик сизаль",
+   "description": "Высота 50 см, с игрушкой",
+   "price": 19.9,
+   "stock": 25,
+   "category": "scratchers",
+   "image": "/img/products/scr-001.svg"
+  },
+  {
+   "article": "SCR-002",
+   "name": "Игровой комплекс «Башня»",
+   "description": "Три уровня, домик, гамак, высота 120 см",
+   "price": 129.0,
+   "stock": 6,
+   "category": "scratchers",
+   "image": "/img/products/scr-002.svg"
+  },
+  {
+   "article": "SCR-003",
+   "name": "Когтеточка картонная волна",
+   "description": "Гофрокартон, с кошачьей мятой в комплекте",
+   "price": 12.5,
+   "stock": 35,
+   "category": "scratchers",
+   "image": "/img/products/scr-003.svg"
+  },
+  {
+   "article": "SCR-004",
+   "name": "Когтеточка угловая настенная",
+   "description": "Защищает углы мебели и обоев",
+   "price": 15.9,
+   "stock": 20,
+   "category": "scratchers",
+   "image": "/img/products/scr-004.svg"
+  },
+  {
+   "article": "VIT-001",
+   "name": "Витамины 8in1 для собак",
+   "description": "Комплекс витаминов для поддержания здоровья собак",
+   "price": 22.0,
+   "stock": 35,
+   "category": "vitamins",
+   "image": "/img/products/vit-001.svg"
+  },
+  {
+   "article": "VIT-003",
+   "name": "Витамины для кошек с таурином",
+   "description": "Для сердца и зрения, 100 таблеток",
+   "price": 14.5,
+   "stock": 40,
+   "category": "vitamins",
+   "image": "/img/products/vit-003.svg"
+  },
+  {
+   "article": "VIT-004",
+   "name": "Омега-3 для шерсти",
+   "description": "Рыбий жир для блестящей шерсти, 250 мл",
+   "price": 27.9,
+   "stock": 22,
+   "category": "vitamins",
+   "image": "/img/products/vit-004.svg"
+  },
+  {
+   "article": "VIT-005",
+   "name": "Хондропротектор для суставов",
+   "description": "Для активных и пожилых собак, 60 таблеток",
+   "price": 39.0,
+   "stock": 15,
+   "category": "vitamins",
+   "image": "/img/products/vit-005.svg"
+  },
+  {
+   "article": "VIT-006",
+   "name": "Паста для вывода шерсти",
+   "description": "Мальт-паста для кошек, 100 г",
+   "price": 11.9,
+   "stock": 30,
+   "category": "vitamins",
+   "image": "/img/products/vit-006.svg"
+  },
+  {
+   "article": "VIT-002",
+   "name": "Капли от блох Frontline",
+   "description": "Капли на холку от блох и клещей для кошек и собак",
+   "price": 35.0,
+   "stock": 20,
+   "category": "parasites",
+   "image": "/img/products/vit-002.svg"
+  },
+  {
+   "article": "PRS-001",
+   "name": "Спрей от блох и клещей",
+   "description": "Для обработки шерсти и лежанок, 250 мл",
+   "price": 24.0,
+   "stock": 25,
+   "category": "parasites",
+   "image": "/img/products/prs-001.svg"
+  },
+  {
+   "article": "PRS-002",
+   "name": "Таблетка от клещей на 3 месяца",
+   "description": "Жевательная таблетка для собак 10–20 кг",
+   "price": 49.0,
+   "stock": 15,
+   "category": "parasites",
+   "image": "/img/products/prs-002.svg"
+  },
+  {
+   "article": "PRS-003",
+   "name": "Шампунь от блох",
+   "description": "Мягкий шампунь для собак и кошек, 200 мл",
+   "price": 12.9,
+   "stock": 30,
+   "category": "parasites",
+   "image": "/img/products/prs-003.svg"
+  },
+  {
+   "article": "GRM-001",
+   "name": "Пуходёрка с кнопкой очистки",
+   "description": "Для собак и кошек с длинной шерстью",
+   "price": 17.9,
+   "stock": 30,
+   "category": "grooming",
+   "image": "/img/products/grm-001.svg"
+  },
+  {
+   "article": "GRM-002",
+   "name": "Когтерез-гильотина",
+   "description": "Безопасная стрижка когтей",
+   "price": 9.5,
+   "stock": 40,
+   "category": "grooming",
+   "image": "/img/products/grm-002.svg"
+  },
+  {
+   "article": "GRM-003",
+   "name": "Шампунь для щенков без слёз",
+   "description": "Гипоаллергенный, 250 мл",
+   "price": 10.9,
+   "stock": 35,
+   "category": "grooming",
+   "image": "/img/products/grm-003.svg"
+  },
+  {
+   "article": "GRM-004",
+   "name": "Зубная паста и щётка",
+   "description": "Набор для ухода за зубами со вкусом курицы",
+   "price": 13.5,
+   "stock": 25,
+   "category": "grooming",
+   "image": "/img/products/grm-004.svg"
+  },
+  {
+   "article": "GRM-005",
+   "name": "Лосьон для чистки ушей",
+   "description": "Бережное очищение ушных раковин, 100 мл",
+   "price": 11.2,
+   "stock": 28,
+   "category": "grooming",
+   "image": "/img/products/grm-005.svg"
+  },
+  {
+   "article": "GRM-006",
+   "name": "Перчатка для вычёсывания",
+   "description": "Силиконовая перчатка-массажёр",
+   "price": 8.9,
+   "stock": 45,
+   "category": "grooming",
+   "image": "/img/products/grm-006.svg"
+  },
+  {
+   "article": "FIL-001",
+   "name": "Наполнитель комкующийся бентонит",
+   "description": "Отлично впитывает запах, 10 л",
+   "price": 15.9,
+   "stock": 50,
+   "category": "fillers",
+   "image": "/img/products/fil-001.svg"
+  },
+  {
+   "article": "FIL-002",
+   "name": "Наполнитель силикагелевый",
+   "description": "Хватает на месяц для одной кошки, 3,8 л",
+   "price": 18.5,
+   "stock": 40,
+   "category": "fillers",
+   "image": "/img/products/fil-002.svg"
+  },
+  {
+   "article": "FIL-003",
+   "name": "Наполнитель древесный",
+   "description": "Натуральные древесные гранулы, 5 кг",
+   "price": 9.9,
+   "stock": 60,
+   "category": "fillers",
+   "image": "/img/products/fil-003.svg"
+  },
+  {
+   "article": "FIL-004",
+   "name": "Наполнитель тофу с ароматом зелёного чая",
+   "description": "Можно смывать в унитаз, 6 л",
+   "price": 21.0,
+   "stock": 30,
+   "category": "fillers",
+   "image": "/img/products/fil-004.svg"
+  },
+  {
+   "article": "FIL-005",
+   "name": "Наполнитель кукурузный",
+   "description": "Лёгкий и биоразлагаемый, 7 л",
+   "price": 16.5,
+   "stock": 25,
+   "category": "fillers",
+   "image": "/img/products/fil-005.svg"
+  },
+  {
+   "article": "TRY-001",
+   "name": "Лоток с высокими бортами",
+   "description": "Пластиковый лоток 50 × 37 см",
+   "price": 14.9,
+   "stock": 30,
+   "category": "trays",
+   "image": "/img/products/try-001.svg"
+  },
+  {
+   "article": "TRY-002",
+   "name": "Туалет-домик с фильтром",
+   "description": "Закрытый лоток с угольным фильтром",
+   "price": 49.0,
+   "stock": 12,
+   "category": "trays",
+   "image": "/img/products/try-002.svg"
+  },
+  {
+   "article": "TRY-003",
+   "name": "Совок для наполнителя",
+   "description": "Совок с крупными прорезями",
+   "price": 3.5,
+   "stock": 80,
+   "category": "trays",
+   "image": "/img/products/try-003.svg"
+  },
+  {
+   "article": "TRY-004",
+   "name": "Коврик под лоток",
+   "description": "Задерживает гранулы наполнителя",
+   "price": 12.0,
+   "stock": 25,
+   "category": "trays",
+   "image": "/img/products/try-004.svg"
+  },
+  {
+   "article": "DIA-001",
+   "name": "Пелёнки впитывающие 60 × 60, 30 шт.",
+   "description": "Для щенков и пожилых собак",
+   "price": 17.9,
+   "stock": 35,
+   "category": "diapers",
+   "image": "/img/products/dia-001.svg"
+  },
+  {
+   "article": "DIA-002",
+   "name": "Пакеты для уборки, 4 рулона",
+   "description": "Биоразлагаемые пакеты с ароматом лаванды",
+   "price": 5.9,
+   "stock": 90,
+   "category": "diapers",
+   "image": "/img/products/dia-002.svg"
+  },
+  {
+   "article": "DIA-003",
+   "name": "Диспенсер для пакетов «Косточка»",
+   "description": "Крепится к поводку, рулон в комплекте",
+   "price": 6.5,
+   "stock": 50,
+   "category": "diapers",
+   "image": "/img/products/dia-003.svg"
+  },
+  {
+   "article": "ROD-001",
+   "name": "Корм для хомяков",
+   "description": "Зерновая смесь с орехами, 500 г",
+   "price": 5.9,
+   "stock": 40,
+   "category": "rodent-food",
+   "image": "/img/products/rod-001.svg"
+  },
+  {
+   "article": "ROD-002",
+   "name": "Корм для кроликов",
+   "description": "Гранулы с люцерной, 1 кг",
+   "price": 8.5,
+   "stock": 35,
+   "category": "rodent-food",
+   "image": "/img/products/rod-002.svg"
+  },
+  {
+   "article": "ROD-003",
+   "name": "Сено луговое",
+   "description": "Душистое сено для грызунов, 40 л",
+   "price": 7.9,
+   "stock": 30,
+   "category": "rodent-food",
+   "image": "/img/products/rod-003.svg"
+  },
+  {
+   "article": "ROD-004",
+   "name": "Палочки-лакомства для шиншилл",
+   "description": "С фруктами и мёдом, 2 шт.",
+   "price": 4.2,
+   "stock": 45,
+   "category": "rodent-food",
+   "image": "/img/products/rod-004.svg"
+  },
+  {
+   "article": "BRD-001",
+   "name": "Корм для волнистых попугаев",
+   "description": "Зерносмесь с витаминами, 500 г",
+   "price": 4.9,
+   "stock": 50,
+   "category": "bird-food",
+   "image": "/img/products/brd-001.svg"
+  },
+  {
+   "article": "BRD-002",
+   "name": "Корм для канареек",
+   "description": "Смесь семян для певчих птиц, 400 г",
+   "price": 5.4,
+   "stock": 30,
+   "category": "bird-food",
+   "image": "/img/products/brd-002.svg"
+  },
+  {
+   "article": "BRD-003",
+   "name": "Минеральный камень для птиц",
+   "description": "Источник кальция, клюв и перья",
+   "price": 2.8,
+   "stock": 60,
+   "category": "bird-food",
+   "image": "/img/products/brd-003.svg"
+  },
+  {
+   "article": "FSH-001",
+   "name": "Хлопья для всех видов рыб",
+   "description": "Основной корм, 100 мл",
+   "price": 6.5,
+   "stock": 40,
+   "category": "fish-food",
+   "image": "/img/products/fsh-001.svg"
+  },
+  {
+   "article": "FSH-002",
+   "name": "Гранулы для золотых рыбок",
+   "description": "Тонущие гранулы, 250 мл",
+   "price": 8.9,
+   "stock": 30,
+   "category": "fish-food",
+   "image": "/img/products/fsh-002.svg"
+  },
+  {
+   "article": "FSH-003",
+   "name": "Корм для черепах",
+   "description": "Палочки с креветкой, 250 мл",
+   "price": 9.5,
+   "stock": 25,
+   "category": "fish-food",
+   "image": "/img/products/fsh-003.svg"
+  },
+  {
+   "article": "CGE-001",
+   "name": "Клетка для хомяка с колесом",
+   "description": "Двухэтажная клетка 47 × 30 см",
+   "price": 59.0,
+   "stock": 8,
+   "category": "cages",
+   "image": "/img/products/cge-001.svg"
+  },
+  {
+   "article": "CGE-002",
+   "name": "Клетка для попугая",
+   "description": "Клетка с кормушками и жёрдочками",
+   "price": 75.0,
+   "stock": 6,
+   "category": "cages",
+   "image": "/img/products/cge-002.svg"
+  },
+  {
+   "article": "CGE-003",
+   "name": "Аквариум 30 л с подсветкой",
+   "description": "Комплект с фильтром и крышкой",
+   "price": 119.0,
+   "stock": 5,
+   "category": "cages",
+   "image": "/img/products/cge-003.svg"
+  },
+  {
+   "article": "CGE-004",
+   "name": "Беговое колесо бесшумное",
+   "description": "Колесо для хомяков и мышей, 20 см",
+   "price": 13.9,
+   "stock": 20,
+   "category": "cages",
+   "image": "/img/products/cge-004.svg"
+  }
+ ]
+}

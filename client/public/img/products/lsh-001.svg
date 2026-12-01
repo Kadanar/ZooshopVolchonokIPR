@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" width="400" height="300">
+  <title>Рулетка-поводок 5 м</title>
+  <defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fde2ec"/><stop offset="1" stop-color="#f7b6cf"/></linearGradient>
+    <linearGradient id="case" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#3a3a3a"/><stop offset="1" stop-color="#141414"/></linearGradient></defs>
+  <rect width="400" height="300" fill="url(#g)"/>
+  <ellipse cx="230" cy="240" rx="120" ry="14" fill="#000" opacity="0.12"/>
+  <!-- ручка -->
+  <path d="M270,150 Q330,170 318,212 Q306,248 262,236 Q228,226 232,190 Z" fill="url(#case)"/>
+  <ellipse cx="282" cy="200" rx="22" ry="17" fill="url(#g)"/>
+  <!-- корпус -->
+  <circle cx="232" cy="128" r="70" fill="url(#case)"/>
+  <circle cx="238" cy="128" r="50" fill="#ff6fae"/>
+  <circle cx="235" cy="100" r="9" fill="none" stroke="#e0407f" stroke-width="3"/><circle cx="235" cy="100" r="2.5" fill="#e0407f"/><circle cx="262" cy="118" r="9" fill="none" stroke="#e0407f" stroke-width="3"/><circle cx="262" cy="118" r="2.5" fill="#e0407f"/><circle cx="240" cy="132" r="9" fill="none" stroke="#e0407f" stroke-width="3"/><circle cx="240" cy="132" r="2.5" fill="#e0407f"/><circle cx="215" cy="118" r="9" fill="none" stroke="#e0407f" stroke-width="3"/><circle cx="215" cy="118" r="2.5" fill="#e0407f"/><circle cx="258" cy="146" r="9" fill="none" stroke="#e0407f" stroke-width="3"/><circle cx="258" cy="146" r="2.5" fill="#e0407f"/><circle cx="230" cy="158" r="9" fill="none" stroke="#e0407f" stroke-width="3"/><circle cx="230" cy="158" r="2.5" fill="#e0407f"/>
+  <!-- кнопка тормоза -->
+  <rect x="262" y="58" width="34" height="16" rx="8" fill="#e0407f" transform="rotate(30 279 66)"/>
+  <!-- выход троса -->
+  <rect x="160" y="122" width="16" height="16" rx="4" fill="#111"/>
+  <path d="M168,130 Q120,170 96,214" stroke="#2b2b2b" stroke-width="11" fill="none" stroke-linecap="round"/>
+  <!-- карабин -->
+  <path d="M96,214 L90,226" stroke="#9aa3ad" stroke-width="5"/>
+  <path d="M84,228 Q80,258 92,262 Q104,258 100,228 Z" fill="none" stroke="#9aa3ad" stroke-width="5"/>
+  <text x="120" y="80" font-family="Arial, sans-serif" font-size="15" font-weight="700" fill="#2b2b2b">лента</text>
+  <rect x="96.0" y="258" width="208" height="32" rx="16" fill="#fff" opacity="0.95"/><text x="200" y="280" font-family="Arial, sans-serif" font-size="17" font-weight="700" fill="#e0407f" text-anchor="middle">5 м · до 20 кг</text>
+</svg>
